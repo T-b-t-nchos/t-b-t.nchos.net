@@ -169,5 +169,5 @@ if (
 
 const ageElement = document.getElementById("age");
 if (ageElement) {
-    ageElement.innerHTML = `${age} y/o 2011 ~ ${isBirthday ? ", Happy my birthday! 🎉" : ""}`;
+    ageElement.innerHTML = `${age} y/o 2011 ~ ${isBirthday ? "(Happy my birthday! 🎉)" : ""}`;
 }
