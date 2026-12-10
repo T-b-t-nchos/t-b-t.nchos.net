@@ -153,6 +153,7 @@ createHistory();
 /*Birthday Age Calculation*/
 const birthday = new Date(2011, 11, 11);
 const today = new Date();
+const isBirthday = today.getMonth() === birthday.getMonth() && today.getDate() === birthday.getDate();
 
 let age = today.getFullYear() - birthday.getFullYear();
 
@@ -168,5 +169,5 @@ if (
 
 const ageElement = document.getElementById("age");
 if (ageElement) {
-    ageElement.textContent = `${age} y/o 2011 ~`;
+    ageElement.innerHTML = `${age} y/o 2011 ~` + isBirthday ? ", Happy my birthday! 🎉" : "";
 }
