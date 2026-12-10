@@ -164,5 +164,5 @@ if (today.getMonth() + 1 < birthMonth) {
 
 const ageElement = document.getElementById("age");
 if (ageElement) {
-    ageElement.textContent = age;
+    ageElement.textContent = age + " y/o 2011 ~";
 }
