@@ -151,18 +151,22 @@ createHistory();
 
 
 /*Birthday Age Calculation*/
-    const birthYear = 2011;
-const birthMonth = 12;
-
+const birthday = new Date(2011, 11, 11);
 const today = new Date();
 
-let age = today.getFullYear() - birthYear;
+let age = today.getFullYear() - birthday.getFullYear();
 
-if (today.getMonth() + 1 < birthMonth) {
+if (
+    today.getMonth() < birthday.getMonth() ||
+    (
+        today.getMonth() === birthday.getMonth() &&
+        today.getDate() < birthday.getDate()
+    )
+) {
     age--;
 }
 
 const ageElement = document.getElementById("age");
 if (ageElement) {
-    ageElement.textContent = age + " y/o 2011 ~";
+    ageElement.textContent = `${age} y/o 2011 ~`;
 }
